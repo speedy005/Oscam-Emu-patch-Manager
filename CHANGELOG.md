@@ -1,5 +1,5 @@
 # Änderungen für oscam_patch_manager.py
-Letzte Aktualisierung: 03.12.2026 23:44
+Letzte Aktualisierung: 04.12.2026 12:55
 
 ---
 
